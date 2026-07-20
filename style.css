@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+	height: 100%;
+	background: linear-gradient(0deg, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 170, 1) 100%);
+    background-attachment: fixed;
+	background-repeat: no-repeat;
+	display: flex;
+	flex-direction: column;
+	min-height: 95vh;
+}
+
+@font-face {
+	font-family: Retro;
+	src: url('assets/font/system-bold.ttf') format('truetype');
+}
+
+/*
+.content {
+	display: flex;
+	gap: 20px;
+}
+*/
+
+.content {
+	display: grid;
+	grid-template-columns: 0.5fr 2fr;
+	gap: 20px;
+	padding: 10px;
+	height: auto;
+}
+
+.contentBlock {
+	background-color: #000055;
+	box-shadow: 15px 15px;
+	border: 5px outset #880088;
+	overflow-wrap: anywhere;
+}
+
+ul {
+	color: #ff00ff;
+	font-size: 20px;
+    font-family: Retro;
+} ul li::marker {
+	content: "-" ;
+	color: #ffffff;
+}
+
+p {
+	color: #ff00ff;
+	font-size: 20px;
+	margin-left: 25px;
+    font-family: Retro;
+}
+
+p.footerText {color: #000000;}
+
+h1 {
+	color: #FFFFFF;
+	text-align: center;	
+    font-family: Retro;
+}
+
+h1.homeButton {
+	text-align: left;
+	color: #CCCCCC;
+	margin-left: 25px;
+	margin-top: 35px;
+}
+
+.whiteText {color: #FFF;}
+
+a {
+    text-decoration: none;
+	color: #FFF;
+} a:hover {	text-decoration: none;
+} a.footer-link {
+	text-decoration: none;
+	color: #550055;
+}
+
+/*==========*/
+
+footer {   
+	width: 100%;
+	bottom: 0;
+	margin-top: auto;
+	margin-bottom: 15px;
+	font-size: 10px;
+	text-align: left;
+    font-family: Retro;
+	display: flex;
+}
+
+li {
+	color: #ffffff;
+} a.li {
+	color: #ff00ff;
+}
